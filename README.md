@@ -1,18 +1,14 @@
 <!-- Rainbow Neon Header -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0080,25:ff8c00,50:00ff87,75:00d9ff,100:8a2be2&height=210&section=header&text=an%20l%C3%AA%20qu%E1%BA%A3%20l%C3%AA&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=mck%20larper%20%E2%9C%A6%20building%20things%20%26%20collecting%20144p%20memes&descAlignY=60&descSize=16&animation=twinkling" width="100%" alt="an lê quả lê header" />
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="an lê quả lê header" />
+</p>
 
-  <a href="https://github.com/notanlee">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=00F5D4&center=true&vCenter=true&width=650&lines=mck+larper+%E2%9A%A1+notanlee;Tauri+%2B+Rust+%2B+React+%2B+SwiftUI+%2B+Java;shipping+desktop%2C+iOS+%26+Minecraft+chaos;powered+by+music+%26+144p+Pinterest+memes" alt="Typing SVG" />
-  </a>
+<div align="center">
+  <p><a href="https://github.com/notanlee"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=00F5D4&center=true&vCenter=true&width=650&lines=mck+larper+%E2%9A%A1+notanlee;Tauri+%2B+Rust+%2B+React+%2B+SwiftUI+%2B+Java;shipping+desktop%2C+iOS+%26+Minecraft+chaos;powered+by+music+%26+144p+Pinterest+memes" alt="Typing SVG" /></a></p>
 
   <p>
-    <a href="https://guns.lol/notanlee">
-      <img src="https://img.shields.io/badge/guns.lol-notanlee-ff0080?style=for-the-badge&logo=linktree&logoColor=white" alt="guns.lol" />
-    </a>
-    <a href="https://notanlee.github.io/">
-      <img src="https://img.shields.io/badge/website-notanlee.github.io-00d9ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="website" />
-    </a>
+    <a href="https://guns.lol/notanlee"><img src="https://img.shields.io/badge/guns.lol-notanlee-ff0080?style=for-the-badge&logo=linktree&logoColor=white" alt="guns.lol" /></a>
+    <a href="https://notanlee.github.io/"><img src="https://img.shields.io/badge/website-notanlee.github.io-00d9ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="website" /></a>
     <img src="https://komarev.com/ghpvc/?username=notanlee&color=8a2be2&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
   </p>
 </div>
@@ -156,6 +152,6 @@
 </div>
 
 <!-- Rainbow Neon Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8a2be2,25:00d9ff,50:00ff87,75:ff8c00,100:ff0080&height=120&section=footer" width="100%" alt="neon rainbow footer" />
-</div>
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="neon rainbow footer" />
+</p>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+  <defs>
+    <linearGradient id="neonWaveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff0080">
+        <animate attributeName="stop-color" values="#ff0080;#ff8c00;#00ff87;#00d9ff;#8a2be2;#ff0080" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="25%" stop-color="#ff8c00">
+        <animate attributeName="stop-color" values="#ff8c00;#00ff87;#00d9ff;#8a2be2;#ff0080;#ff8c00" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#00ff87">
+        <animate attributeName="stop-color" values="#00ff87;#00d9ff;#8a2be2;#ff0080;#ff8c00;#00ff87" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="75%" stop-color="#00d9ff">
+        <animate attributeName="stop-color" values="#00d9ff;#8a2be2;#ff0080;#ff8c00;#00ff87;#00d9ff" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#8a2be2">
+        <animate attributeName="stop-color" values="#8a2be2;#ff0080;#ff8c00;#00ff87;#00d9ff;#8a2be2" dur="8s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+    <linearGradient id="neonWaveGradBack" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8a2be2" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#00d9ff" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#ff0080" stop-opacity="0.45" />
+    </linearGradient>
+    <filter id="textShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <!-- Back translucent animated wave -->
+  <path fill="url(#neonWaveGradBack)">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0,0 L1200,0 L1200,175 Q900,220 600,170 T0,180 Z;
+              M0,0 L1200,0 L1200,185 Q900,140 600,185 T0,165 Z;
+              M0,0 L1200,0 L1200,175 Q900,220 600,170 T0,180 Z" />
+  </path>
+
+  <!-- Main vibrant rainbow neon wave -->
+  <path fill="url(#neonWaveGrad)">
+    <animate attributeName="d" dur="5.5s" repeatCount="indefinite"
+      values="M0,0 L1200,0 L1200,165 Q900,120 600,168 T0,155 Z;
+              M0,0 L1200,0 L1200,150 Q900,205 600,152 T0,172 Z;
+              M0,0 L1200,0 L1200,165 Q900,120 600,168 T0,155 Z" />
+  </path>
+
+  <!-- Twinkling neon stars -->
+  <circle cx="110" cy="45" r="3" fill="#ffffff">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.1s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="240" cy="115" r="2.5" fill="#ffee00">
+    <animate attributeName="opacity" values="1;0.15;1" dur="2.8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="965" cy="52" r="3" fill="#00f5d4">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="1.9s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1095" cy="110" r="2.5" fill="#ffffff">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="340" cy="36" r="2" fill="#ffffff">
+    <animate attributeName="opacity" values="0.3;0.95;0.3" dur="3.1s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="845" cy="128" r="2" fill="#ffee00">
+    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.4s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Crisp centered title and subtitle -->
+  <text x="600" y="96" text-anchor="middle" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="1" filter="url(#textShadow)">an lê quả lê</text>
+  <text x="600" y="136" text-anchor="middle" fill="#ffffff" font-family="'Fira Code', 'Segoe UI', -apple-system, BlinkMacSystemFont, monospace" font-size="18" font-weight="600" opacity="0.95" filter="url(#textShadow)">mck larper ✦ building things &amp; collecting 144p memes</text>
+</svg>
