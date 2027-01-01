@@ -455,7 +455,7 @@ def get_recent_commits(viewer: dict) -> list[str]:
     return lines
 
 
-def gen_pixel_room(theme: dict, commits: list[str]) -> str:
+def gen_pixel_room(theme: dict, commits: list[str], nameplate: str) -> str:
     # Vertical wallpaper stripes
     stripes = []
     for sx in range(0, 880, 32):
@@ -500,7 +500,7 @@ def gen_pixel_room(theme: dict, commits: list[str]) -> str:
         )
     scroll_dist = (len(commits) + 1) * 16
 
-    nameplate_text = render_pixel_text("NOTANLEE", 440, 62, 3.0, theme["nameplate_fg"], gap=3.0, align="center")
+    nameplate_text = render_pixel_text(nameplate, 440, 62, 3.0, theme["nameplate_fg"], gap=3.0, align="center")
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="880" height="448" viewBox="0 0 880 448" shape-rendering="crispEdges">
   <defs>
@@ -876,8 +876,9 @@ def main() -> None:
         },
     ]
 
+    nameplate = (viewer["name"] or viewer["login"]).upper()
     for mode, theme in THEMES.items():
-        (OUT_DIR / f"pixel-room-{mode}.svg").write_text(gen_pixel_room(theme, recent_commits), encoding="utf-8")
+        (OUT_DIR / f"pixel-room-{mode}.svg").write_text(gen_pixel_room(theme, recent_commits, nameplate), encoding="utf-8")
         (OUT_DIR / f"studio-about-{mode}.svg").write_text(gen_studio_about(theme, viewer, avatar_rects), encoding="utf-8")
         (OUT_DIR / f"pixel-hud-{mode}.svg").write_text(
             gen_pixel_hud(theme, commits_count, prs_count, total_stars, best_streak), encoding="utf-8"

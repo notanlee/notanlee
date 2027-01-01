@@ -14,7 +14,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="./assets/pixel-studio/studio-about-light.svg" />
-    <img src="./assets/pixel-studio/studio-about-dark.svg" width="100%" alt="About an lê quả lê" />
+    <img src="./assets/pixel-studio/studio-about-dark.svg" width="100%" alt="About Evann" />
   </picture>
 </p>
 
