@@ -883,7 +883,6 @@ def main() -> None:
             gen_pixel_hud(theme, commits_count, prs_count, total_stars, best_streak), encoding="utf-8"
         )
         (OUT_DIR / f"pixel-header-projects-{mode}.svg").write_text(gen_pixel_header(theme, "PROJECTS"), encoding="utf-8")
-        (OUT_DIR / f"pixel-header-memes-{mode}.svg").write_text(gen_pixel_header(theme, "MEMES"), encoding="utf-8")
         for proj in projects:
             (OUT_DIR / f"pixel-card-{proj['slug']}-{mode}.svg").write_text(
                 gen_project_card(theme, proj["slug"], proj["name"], proj["desc"], proj["stars"], proj["code"], proj["lang"]),
